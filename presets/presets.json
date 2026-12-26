@@ -1,0 +1,709 @@
+{
+  "presets": [
+    {
+      "name": "Default",
+      "number": 0,
+      "values": {
+        "bandwidth": 0,
+        "low_boost": 0,
+        "low_atten": 0,
+        "low_freq": "30 Hz",
+        "high_boost": 0,
+        "high_freq": "8 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass Simple",
+      "values": {
+        "bandwidth": 0,
+        "low_boost": 4,
+        "low_atten": 0,
+        "low_freq": "60 Hz",
+        "high_boost": 0,
+        "high_freq": "8 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass Girth",
+      "values": {
+        "bandwidth": 6,
+        "low_boost": 4.3,
+        "low_atten": 5.45,
+        "low_freq": "100 Hz",
+        "high_boost": 6.45,
+        "high_freq": "3 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass DI Warmth",
+      "values": {
+        "bandwidth": 5.25,
+        "low_boost": 2.69,
+        "low_atten": 0,
+        "low_freq": "100 Hz",
+        "high_boost": 0,
+        "high_freq": "4 kHz",
+        "high_atten": 4.84,
+        "atten_sel": "5 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass Fingers",
+      "values": {
+        "bandwidth": 8.21,
+        "low_boost": 1.81,
+        "low_atten": 0,
+        "low_freq": "60 Hz",
+        "high_boost": 5.69,
+        "high_freq": "4 kHz",
+        "high_atten": 0,
+        "atten_sel": "5 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass Dark Sub",
+      "values": {
+        "bandwidth": 0,
+        "low_boost": 4.4,
+        "low_atten": 4.35,
+        "low_freq": "30 Hz",
+        "high_boost": 0,
+        "high_freq": "4 kHz",
+        "high_atten": 8.35,
+        "atten_sel": "5 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass Defined",
+      "values": {
+        "bandwidth": 2.65,
+        "low_boost": 3.6,
+        "low_atten": 0,
+        "low_freq": "100 Hz",
+        "high_boost": 3.1,
+        "high_freq": "5 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass Round Top",
+      "values": {
+        "bandwidth": 7.7,
+        "low_boost": 3.75,
+        "low_atten": 0,
+        "low_freq": "100 Hz",
+        "high_boost": 0,
+        "high_freq": "3 kHz",
+        "high_atten": 7.85,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Sub Loop",
+      "values": {
+        "bandwidth": 3.58,
+        "low_boost": 5.54,
+        "low_atten": 0,
+        "low_freq": "30 Hz",
+        "high_boost": 0,
+        "high_freq": "8 kHz",
+        "high_atten": 7.46,
+        "atten_sel": "5 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass Dub Dark",
+      "values": {
+        "bandwidth": 7.43,
+        "low_boost": 8.16,
+        "low_atten": 0,
+        "low_freq": "60 Hz",
+        "high_boost": 0,
+        "high_freq": "3 kHz",
+        "high_atten": 10,
+        "atten_sel": "5 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Sub Thin Top",
+      "values": {
+        "bandwidth": 8.41,
+        "low_boost": 4.5,
+        "low_atten": 9.91,
+        "low_freq": "100 Hz",
+        "high_boost": 7.43,
+        "high_freq": "3 kHz",
+        "high_atten": 8.76,
+        "atten_sel": "5 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass Low Pair",
+      "values": {
+        "bandwidth": 5,
+        "low_boost": 4,
+        "low_atten": 4.5,
+        "low_freq": "100 Hz",
+        "high_boost": 3,
+        "high_freq": "3 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Kick Tight",
+      "values": {
+        "bandwidth": 2.77,
+        "low_boost": 3.01,
+        "low_atten": 5.02,
+        "low_freq": "60 Hz",
+        "high_boost": 2.33,
+        "high_freq": "4 kHz",
+        "high_atten": 0,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Kick Driven",
+      "values": {
+        "bandwidth": 5.9,
+        "low_boost": 4.1,
+        "low_atten": 0.66,
+        "low_freq": "60 Hz",
+        "high_boost": 4.1,
+        "high_freq": "5 kHz",
+        "high_atten": 1.75,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Kick Click",
+      "values": {
+        "bandwidth": 0,
+        "low_boost": 2.7,
+        "low_atten": 1.2,
+        "low_freq": "60 Hz",
+        "high_boost": 6,
+        "high_freq": "10 kHz",
+        "high_atten": 1.4,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Snare Fat",
+      "values": {
+        "bandwidth": 2.85,
+        "low_boost": 6.45,
+        "low_atten": 7.9,
+        "low_freq": "60 Hz",
+        "high_boost": 5.25,
+        "high_freq": "8 kHz",
+        "high_atten": 2.5,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Overheads Shine",
+      "values": {
+        "bandwidth": 6.79,
+        "low_boost": 0,
+        "low_atten": 3.17,
+        "low_freq": "30 Hz",
+        "high_boost": 3.97,
+        "high_freq": "10 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Overheads Tight",
+      "values": {
+        "bandwidth": 7.25,
+        "low_boost": 0,
+        "low_atten": 6,
+        "low_freq": "60 Hz",
+        "high_boost": 4.45,
+        "high_freq": "12 kHz",
+        "high_atten": 1,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Room Clean",
+      "values": {
+        "bandwidth": 8.6,
+        "low_boost": 3.95,
+        "low_atten": 10,
+        "low_freq": "100 Hz",
+        "high_boost": 7.05,
+        "high_freq": "12 kHz",
+        "high_atten": 5.9,
+        "atten_sel": "5 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Drum Room Crunch",
+      "values": {
+        "bandwidth": 9,
+        "low_boost": 4.3,
+        "low_atten": 0,
+        "low_freq": "100 Hz",
+        "high_boost": 9.1,
+        "high_freq": "4 kHz",
+        "high_atten": 6.6,
+        "atten_sel": "5 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Hat Thin Bright",
+      "values": {
+        "bandwidth": 2.8,
+        "low_boost": 0,
+        "low_atten": 6,
+        "low_freq": "100 Hz",
+        "high_boost": 5,
+        "high_freq": "10 kHz",
+        "high_atten": 5.7,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Kick Deep",
+      "values": {
+        "bandwidth": 3.8,
+        "low_boost": 4.4,
+        "low_atten": 8,
+        "low_freq": "30 Hz",
+        "high_boost": 4,
+        "high_freq": "4 kHz",
+        "high_atten": 10,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Kick Low Pair",
+      "values": {
+        "bandwidth": 4,
+        "low_boost": 4,
+        "low_atten": 4,
+        "low_freq": "60 Hz",
+        "high_boost": 3,
+        "high_freq": "5 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Snare Wide Crack",
+      "values": {
+        "bandwidth": 10,
+        "low_boost": 3.5,
+        "low_atten": 0,
+        "low_freq": "100 Hz",
+        "high_boost": 5,
+        "high_freq": "5 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Tom Body",
+      "values": {
+        "bandwidth": 5,
+        "low_boost": 4.5,
+        "low_atten": 3,
+        "low_freq": "100 Hz",
+        "high_boost": 4,
+        "high_freq": "5 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bus",
+      "name": "Drum Bus Earth and Air",
+      "values": {
+        "bandwidth": 4.42,
+        "low_boost": 4.5,
+        "low_atten": 1.5,
+        "low_freq": "60 Hz",
+        "high_boost": 4.5,
+        "high_freq": "10 kHz",
+        "high_atten": 0,
+        "atten_sel": "5 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bus",
+      "name": "Drum Bus Excite",
+      "values": {
+        "bandwidth": 9.04,
+        "low_boost": 3.32,
+        "low_atten": 0,
+        "low_freq": "60 Hz",
+        "high_boost": 6.52,
+        "high_freq": "12 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bus",
+      "name": "Mix Low and Air",
+      "values": {
+        "bandwidth": 2.77,
+        "low_boost": 3.01,
+        "low_atten": 0,
+        "low_freq": "30 Hz",
+        "high_boost": 1.99,
+        "high_freq": "16 kHz",
+        "high_atten": 0,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bus",
+      "name": "Mix Air and Weight",
+      "values": {
+        "bandwidth": 3.23,
+        "low_boost": 3.91,
+        "low_atten": 0,
+        "low_freq": "30 Hz",
+        "high_boost": 6.32,
+        "high_freq": "12 kHz",
+        "high_atten": 0,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bus",
+      "name": "Mix Air",
+      "values": {
+        "bandwidth": 3.99,
+        "low_boost": 0,
+        "low_atten": 0,
+        "low_freq": "30 Hz",
+        "high_boost": 6.32,
+        "high_freq": "12 kHz",
+        "high_atten": 0,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bus",
+      "name": "Gentle Polish",
+      "values": {
+        "bandwidth": 0,
+        "low_boost": 1.15,
+        "low_atten": 0,
+        "low_freq": "60 Hz",
+        "high_boost": 2.05,
+        "high_freq": "8 kHz",
+        "high_atten": 0.85,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bus",
+      "name": "Master Gloss",
+      "values": {
+        "bandwidth": 5,
+        "low_boost": 2,
+        "low_atten": 2,
+        "low_freq": "60 Hz",
+        "high_boost": 3,
+        "high_freq": "10 kHz",
+        "high_atten": 0,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Bus",
+      "name": "Mix Weight and Sheen",
+      "values": {
+        "bandwidth": 6,
+        "low_boost": 3.2,
+        "low_atten": 0,
+        "low_freq": "100 Hz",
+        "high_boost": 4,
+        "high_freq": "8 kHz",
+        "high_atten": 0,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Vocal Forward",
+      "values": {
+        "bandwidth": 5.65,
+        "low_boost": 2.3,
+        "low_atten": 2.85,
+        "low_freq": "60 Hz",
+        "high_boost": 4.25,
+        "high_freq": "16 kHz",
+        "high_atten": 1.8,
+        "atten_sel": "5 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Vocal Lift",
+      "values": {
+        "bandwidth": 10,
+        "low_boost": 0,
+        "low_atten": 3.17,
+        "low_freq": "100 Hz",
+        "high_boost": 3.97,
+        "high_freq": "16 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Vocal Sheen",
+      "values": {
+        "bandwidth": 8.65,
+        "low_boost": 3.55,
+        "low_atten": 3.45,
+        "low_freq": "60 Hz",
+        "high_boost": 5.6,
+        "high_freq": "10 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Vocal Trim and Air",
+      "values": {
+        "bandwidth": 9,
+        "low_boost": 0,
+        "low_atten": 3,
+        "low_freq": "30 Hz",
+        "high_boost": 3,
+        "high_freq": "16 kHz",
+        "high_atten": 0,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Vocal Warmth",
+      "values": {
+        "bandwidth": 8,
+        "low_boost": 3,
+        "low_atten": 0,
+        "low_freq": "100 Hz",
+        "high_boost": 2,
+        "high_freq": "12 kHz",
+        "high_atten": 2,
+        "atten_sel": "5 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Guitar",
+      "name": "Electric Bite",
+      "values": {
+        "bandwidth": 4.55,
+        "low_boost": 4.55,
+        "low_atten": 5.2,
+        "low_freq": "100 Hz",
+        "high_boost": 7.15,
+        "high_freq": "5 kHz",
+        "high_atten": 5.75,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Guitar",
+      "name": "Acoustic Presence",
+      "values": {
+        "bandwidth": 0.55,
+        "low_boost": 2.25,
+        "low_atten": 3.15,
+        "low_freq": "20 Hz",
+        "high_boost": 3.8,
+        "high_freq": "10 kHz",
+        "high_atten": 2.65,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Guitar",
+      "name": "Distorted Gtr Focus",
+      "values": {
+        "bandwidth": 0,
+        "low_boost": 3,
+        "low_atten": 2.6,
+        "low_freq": "100 Hz",
+        "high_boost": 4.8,
+        "high_freq": "5 kHz",
+        "high_atten": 0,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Guitar",
+      "name": "Guitar Solo Lift",
+      "values": {
+        "bandwidth": 4,
+        "low_boost": 0,
+        "low_atten": 0,
+        "low_freq": "100 Hz",
+        "high_boost": 5,
+        "high_freq": "5 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Tone",
+      "name": "Simple Air",
+      "values": {
+        "bandwidth": 8,
+        "low_boost": 0,
+        "low_atten": 0,
+        "low_freq": "30 Hz",
+        "high_boost": 6,
+        "high_freq": "16 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Tone",
+      "name": "Bright Lift",
+      "values": {
+        "bandwidth": 2.15,
+        "low_boost": 6.7,
+        "low_atten": 0,
+        "low_freq": "100 Hz",
+        "high_boost": 7.55,
+        "high_freq": "3 kHz",
+        "high_atten": 1.45,
+        "atten_sel": "20 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Tone",
+      "name": "Sample Cleaner",
+      "values": {
+        "bandwidth": 5,
+        "low_boost": 0,
+        "low_atten": 3.5,
+        "low_freq": "30 Hz",
+        "high_boost": 1.05,
+        "high_freq": "8 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Tone",
+      "name": "Low-End Trick",
+      "values": {
+        "bandwidth": 5,
+        "low_boost": 5,
+        "low_atten": 5,
+        "low_freq": "60 Hz",
+        "high_boost": 0,
+        "high_freq": "10 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    },
+    {
+      "folder": "Keys",
+      "name": "Upright Piano",
+      "values": {
+        "bandwidth": 5.4,
+        "low_boost": 0,
+        "low_atten": 3.7,
+        "low_freq": "60 Hz",
+        "high_boost": 4.7,
+        "high_freq": "8 kHz",
+        "high_atten": 0,
+        "atten_sel": "10 kHz",
+        "eq_in": "In"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "TUBE EQ 1A",
+  "manufacturer": "lolfireball",
+  "version": "0.1.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "LHE1",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "TUBE EQ 1A",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Lo Boost"
+    },
+    {
+      "parameter": 2,
+      "label": "Lo Atten"
+    },
+    {
+      "parameter": 4,
+      "label": "Hi Boost"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 3,
+      "label": "Lo Freq"
+    },
+    {
+      "parameter": 5,
+      "label": "Hi Freq"
+    },
+    {
+      "parameter": 6,
+      "label": "Hi Atten"
+    }
+  ],
+  "file32": "VST/tube-eq-1a-arm32.so",
+  "file64": "VST/tube-eq-1a-arm64.so",
+  "description": "Passive program equalizer with a tube make-up stage. Based on ASP Pullteq P-A1 by ClouDSP.",
+  "author": "lolfireball",
+  "url": "",
+  "license": "AGPL-3.0"
+}

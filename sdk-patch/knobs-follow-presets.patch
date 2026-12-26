@@ -1,0 +1,43 @@
+diff --git a/framework/mpc_plugin.h b/framework/mpc_plugin.h
+index c1f1ad5..7b79a2a 100644
+--- a/framework/mpc_plugin.h
++++ b/framework/mpc_plugin.h
+@@ -527,6 +527,9 @@ public:
+     {
+         if (host_ && effect_) host_(effect_, audioMasterAutomate, i, 0, nullptr, getNormalised(i));
+     }
++    // Tell the host every value. The MPC draws the screen from its own copy of the values and does not read them again
++    // after it has loaded a preset, so without this the sound changes and the knobs stay where they were.
++    void notifyHostAllParametersChanged() { for (int i = 0; i < numParams(); ++i) notifyHostParameterChanged(i); }
+     // Ask the host to re-read parameter names/values (needed if your names change dynamically).
+     void requestDisplayUpdate() { if (host_ && effect_) host_(effect_, audioMasterUpdateDisplay, 0, 0, nullptr, 0.0f); }
+     // Queue a MIDI event to send to the host at the end of this process() call.
+@@ -582,7 +585,11 @@ public:
+         // Hosts normally prepare (sample rate, block size, resume) before processing, so this
+         // lazy prepare only runs if a host changes the sample rate without suspending first.
+         if (!prepared_) { prepare(sampleRate_, blockSize_ > 0 ? blockSize_ : numFrames); prepared_ = true; }
+-        if (stateLoadPending_.exchange(false, std::memory_order_acq_rel)) reset();
++        if (stateLoadPending_.exchange(false, std::memory_order_acq_rel))
++        {
++            reset();
++            notifyHostAllParametersChanged();   // again, in case the host was not listening while it was still loading
++        }
+         if (numFrames > blockSize_) blockSize_ = numFrames;
+ 
+         ProcessContext ctx;
+@@ -678,6 +685,7 @@ public:
+         uint32_t extraLen = 0;
+         if (getU32(extraLen) && pos + extraLen <= size && extraLen > 0) loadExtraState(data + pos, extraLen);
+         stateLoadPending_.store(true, std::memory_order_release);
++        notifyHostAllParametersChanged();
+         return true;
+     }
+ 
+@@ -820,6 +828,7 @@ public:
+         for (int k = 0; k < numParams() && k < (int)p.plainValues.size(); ++k)
+             if (!isMpeLocked(k, locked)) set(k, p.plainValues[(size_t)k]);
+         stateLoadPending_.store(true, std::memory_order_release);
++        notifyHostAllParametersChanged();
+     }
+ 
+     std::string displayText(int i)
