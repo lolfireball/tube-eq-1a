@@ -64,8 +64,8 @@ What is left is the rounding of the oversampling filters, which work in single p
 **CPU,** estimated for the MPC's kind of processor, one instance at 44.1 kHz: from about 12 % of a Cortex-A55 core at
 1.8 GHz to about 0.5 %. On the ARM64 computer it was built on, it takes 10 times less than before.
 
-**Not confirmed on an MPC yet:** CPU use, and that the knobs follow a loaded preset. The rest was tested with the SDK's
-host simulator.
+**Tested** with the SDK's host simulator and by lolfireball on an MPC Live III, where everything worked. CPU use has not been
+measured on an MPC.
 
 ## Install
 
